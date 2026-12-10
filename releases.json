@@ -1,8 +1,8 @@
 {
   "versionCode": 108,
   "versionName": "1.4.2-beta",
-  "apk": "https://ad83d3733c0cb622169b8c02cc007424.r2.cloudflarestorage.com/pocket-lm/app/pitanga-v1.4.2-beta.apk?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=909a166c7d70aa031e7f08db610ef000%2F20261209%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261209T004426Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=ceb69927cefaa821f171c1832b2f5ac7f0a4d4c517ba091f6b96b01d07c13ad4",
-  "modeloUrl": "https://ad83d3733c0cb622169b8c02cc007424.r2.cloudflarestorage.com/pocket-lm/app/pitanga-v9-q4_k_m.gguf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=909a166c7d70aa031e7f08db610ef000%2F20261209%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261209T004426Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=4c9089d8e51b5e4610b01c22fc6eeaa087e68c55c0552229a2aabb77f81fc035",
+  "apk": "https://ad83d3733c0cb622169b8c02cc007424.r2.cloudflarestorage.com/pocket-lm/app/pitanga-v1.4.2-beta.apk?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=909a166c7d70aa031e7f08db610ef000%2F20261210%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261210T000022Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=32032416adfdce156b7923446c6c72954b6ecd0c774d01a9f69151e8556b6fc1",
+  "modeloUrl": "https://ad83d3733c0cb622169b8c02cc007424.r2.cloudflarestorage.com/pocket-lm/app/pitanga-v9-q4_k_m.gguf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=909a166c7d70aa031e7f08db610ef000%2F20261210%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261210T000022Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=35090a362c4c431e14f8a103ae1d114a04357e2f16e58f9076a488f76961c868",
   "releases": [
     {
       "versao": "1.4.2-beta",
